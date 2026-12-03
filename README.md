@@ -7,13 +7,10 @@
     <a href="https://github.com/Takayashii/Cleanify"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Takayashii%2FCleanify-181717?logo=github&logoColor=white"></a>
     <a href="https://spicetify.app/docs/getting-started"><img alt="Spicetify" src="https://img.shields.io/badge/Spicetify-Compatible-1DB954?logo=spotify&logoColor=white"></a>
     <img alt="Spotify" src="https://img.shields.io/badge/Spotify-Desktop-1DB954?logo=spotify&logoColor=white">
-    <img alt="Platform" src="https://img.shields.io/badge/Platform-Desktop-0A66C2">
   </p>
 </div>
 
 <br />
-
-![Cleanify preview](cleanify-banner-v2.png)
 
 ## Overview
 
