@@ -1094,6 +1094,8 @@ body > .GenericModal__overlay > .GenericModal {
     margin: 0 !important;
 }
 body > .GenericModal__overlay .main-embedWidgetGenerator-container {
+    display: flex !important;
+    flex-direction: column !important;
     width: 100% !important;
     min-width: 0 !important;
     max-width: 100% !important;
@@ -1629,4 +1631,83 @@ body.npv-modern #NPVCardToggle {
 body.global-nav-floating:not(.npv-compact):not(.right-sidebar-auto-hide) .Root__right-sidebar {
   position: relative !important;
   top: calc(var(--x-hover-target-top, 74px) - var(--panel-gap, 8px) * 3) !important;
+}
+
+
+/* ===== Right Sidebar: frosted glass + faded content panel ===== */
+
+/* Frosted glass base (all display modes) */
+.Root__right-sidebar {
+    background-color: rgba(7, 16, 17, 0.30) !important;
+    backdrop-filter: blur(28px) saturate(150%) !important;
+    -webkit-backdrop-filter: blur(28px) saturate(150%) !important;
+}
+.Root__right-sidebar .Root__right-sidebar-peek,
+.Root__right-sidebar aside,
+.Root__right-sidebar aside > div:first-child {
+    background-color: transparent !important;
+    background-image: none !important;
+}
+
+/* Vertical gradient, rounded clip and dynamic (transparent) cards */
+body:not(.npv-modern) .Root__right-sidebar {
+    background-image: linear-gradient(to bottom, rgba(255, 255, 255, 0.10) 0%, rgba(7, 16, 17, 0.08) 45%, rgba(2, 6, 7, 0.60) 100%) !important;
+    border-radius: 12px !important;
+    overflow: hidden !important;
+    --background-elevated-base: transparent !important;
+    --background-elevated-highlight: transparent !important;
+    --section-background-base: transparent !important;
+    --background-highlight: transparent !important;
+    --background-tinted-base: transparent !important;
+    --spice-card: transparent !important;
+    --spice-rgb-card: 7, 16, 17 !important;
+    --spice-rgb-main-elevated: 7, 16, 17 !important;
+    --clr-surface-1-rgb: 7, 16, 17 !important;
+}
+
+/* Nested panel below the cover art: subtle border/fill that fades out before Credits */
+body:not(.npv-modern) .main-nowPlayingView-panel > div:has(#SpicyLyricsNPVCard) {
+    position: relative !important;
+    isolation: isolate !important;
+    margin-top: 12px !important;
+    margin-left: -8px !important;
+    margin-right: -8px !important;
+    padding: 12px !important;
+    box-sizing: border-box !important;
+    border: none !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    --cf-fade-start: 333px;
+    --cf-fade-end: 483px;
+}
+body:not(.npv-modern) .main-nowPlayingView-panel > div:has(#SpicyLyricsNPVCard)::before {
+    content: "" !important;
+    position: absolute !important;
+    inset: 0 !important;
+    z-index: -1 !important;
+    pointer-events: none !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    border-radius: 16px !important;
+    background: rgba(255, 255, 255, 0.03) !important;
+    -webkit-mask-image: linear-gradient(to bottom, #000 0px, #000 var(--cf-fade-start, 380px), transparent var(--cf-fade-end, 480px)) !important;
+    mask-image: linear-gradient(to bottom, #000 0px, #000 var(--cf-fade-start, 380px), transparent var(--cf-fade-end, 480px)) !important;
+}
+
+/* Spicy Lyrics card: translucent overlay + soft drop shadow */
+body:not(.npv-modern) #SpicyLyricsNPVCard {
+    background-color: rgba(255, 255, 255, 0.04) !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35) !important;
+}
+
+/* Spicy Lyrics show/hide arrow: same background as the card, keep its inset outline */
+body:not(.npv-modern) #NPVCardToggle {
+    background-color: transparent !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    box-shadow: rgba(255, 255, 255, 0.36) 0px 1px 0px 0px inset,
+                rgba(255, 255, 255, 0.16) 0px 0px 0px 1px inset,
+                rgba(255, 255, 255, 0.18) 0px -1px 0px 0px inset !important;
+    color: rgba(255, 255, 255, 0.9) !important;
 }
