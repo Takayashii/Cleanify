@@ -64,8 +64,6 @@
   </tr>
 </table>
 
----
-
 ## Install
 
 **Spicetify Marketplace** *(recommended)*
