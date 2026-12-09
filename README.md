@@ -10,7 +10,9 @@
 </p>
 </div>
 
-<h2 align="center">Features<br/><sub><em>Every capture below is the real theme in action.</em></sub></h2>
+<h2 align="center">Features</h2>
+
+<p align="center"><em>Every capture below is the real theme in action.</em></p>
 
 <table>
   <tr>
