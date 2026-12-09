@@ -16,27 +16,34 @@
 
 ---
 
-## Preview
+## Gallery
 
 <table>
 <tr>
-<td width="50%" align="center" valign="top">
-<img src="assets/live-updates.gif" alt="Live updates"/>
-<br/><sub><strong>LIVE UPDATES</strong> — change a setting and see it happen, no reloads.</sub>
+<td width="34%" align="center" valign="middle">
+<img src="assets/lyrics-integration.gif" width="200" alt="Spicy Lyrics"/>
 </td>
-<td width="50%" align="center" valign="top">
-<img src="assets/lyrics-integration.gif" alt="Spicy Lyrics"/>
-<br/><sub><strong>SPICY LYRICS</strong> — synced, animated lyrics inside Now Playing.</sub>
+<td width="66%" valign="middle">
+<h3>Spicy Lyrics</h3>
+<p>Synced, animated lyrics that live right inside Now Playing. Minimal and simple modes, selectable animation styles, duet handling, a playback timing offset and cache tools — all built in.</p>
+<p><sub>Also available in Fullscreen, Cinema View and Popup Lyrics.</sub></p>
 </td>
 </tr>
+</table>
+
+<table>
 <tr>
-<td width="50%" align="center" valign="top">
-<img src="assets/canvas-features.gif" alt="Canvas"/>
-<br/><sub><strong>CANVAS</strong> — artwork that spills across the whole view.</sub>
+<td width="33%" align="center" valign="top">
+<img src="assets/live-updates.gif" width="100%" alt="Live updates"/>
+<br/><sub><strong>LIVE UPDATES</strong><br/>See every change the moment you make it.</sub>
 </td>
-<td width="50%" align="center" valign="top">
-<img src="assets/cleanify-settings.gif" alt="Cleanify Settings"/>
-<br/><sub><strong>CLEANIFY SETTINGS</strong> — every corner of the UI, tuned to taste.</sub>
+<td width="33%" align="center" valign="top">
+<img src="assets/canvas-features.gif" width="100%" alt="Canvas"/>
+<br/><sub><strong>CANVAS</strong><br/>Artwork that spills across the whole view.</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<img src="assets/cleanify-settings.gif" width="100%" alt="Cleanify Settings"/>
+<br/><sub><strong>SETTINGS</strong><br/>Tune the entire UI, no CSS required.</sub>
 </td>
 </tr>
 </table>
