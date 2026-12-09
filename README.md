@@ -10,7 +10,7 @@
 </p>
 </div>
 
-<h2 align="center">Features</h2>
+<p align="center"><img src="assets/features-title.svg" width="300" alt="Features" /></p>
 
 <p align="center"><em>Every capture below is the real theme in action.</em></p>
 
