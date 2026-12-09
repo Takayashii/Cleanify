@@ -1,9 +1,10 @@
 <div align="center">
-<img src="Cleanify-text.png" width="760" alt="Cleanify" />
+<img src="Cleanify-text.png" width="740" alt="Cleanify" />
 <p><strong>The Spotify desktop, refined.</strong></p>
 <p>Glass, precision and calm — a modern theme for the Spotify desktop client, built on Spicetify.</p>
 <p>
 <a href="https://github.com/Takayashii/Cleanify"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Takayashii%2FCleanify-181717?logo=github&logoColor=white"></a>
+<a href="https://github.com/Takayashii/Cleanify/releases"><img alt="Version" src="https://img.shields.io/badge/Version-1.1.1-4FD8EB?logo=github&logoColor=white"></a>
 <a href="https://spicetify.app/docs/getting-started"><img alt="Spicetify" src="https://img.shields.io/badge/Spicetify-Compatible-1DB954?logo=spotify&logoColor=white"></a>
 <img alt="Spotify" src="https://img.shields.io/badge/Spotify-Desktop-1DB954?logo=spotify&logoColor=white">
 </p>
@@ -13,48 +14,50 @@
 
 ## Features
 
+<p align="center"><em>Every capture below is the real theme in action.</em></p>
+
 <table>
   <tr>
-    <td width="55%">
+    <td width="55%" align="center" valign="middle">
       <img src="assets/live-updates.gif" alt="Live updates" width="100%" />
     </td>
-    <td width="45%">
+    <td width="45%" valign="middle">
       <h3>Live Updates</h3>
       <p>Every setting applies the instant you change it — colors, blur, layout and lyrics, with no reload and no restart.</p>
     </td>
   </tr>
   <tr>
-    <td width="45%">
+    <td width="45%" valign="middle">
       <h3>Built-in Spicy Lyrics</h3>
       <p>Seamless integration with <strong>Spicy Lyrics</strong> — synced animation, duet handling, timing offset and cache tools, matching the translucent, futuristic aesthetic of the theme.</p>
     </td>
-    <td width="55%">
+    <td width="55%" align="center" valign="middle">
       <img src="assets/lyrics-integration.gif" alt="Spicy Lyrics Integration" width="230" />
     </td>
   </tr>
   <tr>
-    <td width="55%">
+    <td width="55%" align="center" valign="middle">
       <img src="assets/canvas-features.gif" alt="Canvas artwork" width="100%" />
     </td>
-    <td width="45%">
+    <td width="45%" valign="middle">
       <h3>Canvas Artwork</h3>
       <p>Full-bleed canvas artwork that blends into the layout, with dynamic backgrounds that follow the current track.</p>
     </td>
   </tr>
   <tr>
-    <td width="45%">
+    <td width="45%" valign="middle">
       <h3>Deep Customization</h3>
       <p>A live settings panel for colors, backgrounds, player and sidebar modes, typography and borders — introduced in <code>v1.1.0</code>, with import/export and per-area resets.</p>
     </td>
-    <td width="55%">
+    <td width="55%" align="center" valign="middle">
       <img src="assets/cleanify-settings.gif" alt="Cleanify Settings" width="100%" />
     </td>
   </tr>
   <tr>
-    <td width="55%">
+    <td width="55%" align="center" valign="middle">
       <img src="assets/dock-navbar.gif" alt="Floating dock navbar" width="100%" />
     </td>
-    <td width="45%">
+    <td width="45%" valign="middle">
       <h3>Floating Dock Navbar</h3>
       <p>A slim, auto‑hiding dock that keeps navigation out of the way and appears exactly when you need it.</p>
     </td>
