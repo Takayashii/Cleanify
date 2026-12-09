@@ -14,6 +14,36 @@
 
 <p align="center"><img src="assets/cleanify-showcase.gif" width="100%" alt="Cleanify showcase" /></p>
 
+A full desktop redesign — not a skin. Cleanify rebuilds Spotify around glass, depth and motion, then hands you the controls to make it your own.
+
+#### Look & feel
+- Glass surfaces with adjustable blur, brightness, saturation, contrast and opacity.
+- Dynamic backgrounds that follow the current track — or your own static image and tint.
+- Complete color control: accent, background and a full color theme.
+- Border controls (radius, thickness, style, color) and typography for headings, body and lyrics.
+- Optional custom window controls and a short Cleanify splash on launch.
+
+#### Player & layout
+- Three player modes — Normal, Compact and Modern — plus a floating, auto‑hiding player.
+- Cover‑art source, radius and size, glass sliders and a volume slider on the artwork.
+- Floating navbar and library with adjustable position, activation size and hover behavior.
+- Homepage layout options and a customizable top bar.
+
+#### Right sidebar
+- Default, Compact and Modern display modes with backdrop blur and cover‑art sizing.
+- A clean vertical stack of cover art, track info and lyrics that blends into the background.
+
+#### Lyrics
+- Bundled Spicy Lyrics with sync, minimal and simple modes and selectable animation styles.
+- Duet handling, line‑hover highlight and a playback timing offset.
+- Cache tools, popup / Fullscreen / Cinema lyrics and a volume control on the artwork.
+
+#### Customization & performance
+- A large, live settings panel — changes apply instantly, with no reload.
+- Import and export your configuration, and reset color, theme or layout individually.
+- A Performance Mode that drops heavy blur, glow, glass and lyrics when you need frames.
+- Developer Mode with extra logging and debug utilities for power users.
+
 ## Install
 
 **Spicetify Marketplace** *(recommended)*
