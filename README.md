@@ -1,85 +1,76 @@
 <div align="center">
-
-  <img src="assets/dock-navbar.gif" width="900" alt="Cleanify — floating dock navbar"/>
-
-  <br/><br/>
-
-  <h1>Cleanify</h1>
-  <p><em>Spotify, reimagined.</em></p>
-
-  <p>A glass‑first, deeply customizable theme for the Spotify desktop client, built on <b>Spicetify</b>.<br/>
-  Install it once — then make it yours.</p>
-
-  <p>
-    <a href="https://github.com/Takayashii/Cleanify"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Takayashii%2FCleanify-181717?logo=github&logoColor=white"></a>
-    <a href="https://spicetify.app/docs/getting-started"><img alt="Spicetify" src="https://img.shields.io/badge/Spicetify-Compatible-1DB954?logo=spotify&logoColor=white"></a>
-    <img alt="Spotify" src="https://img.shields.io/badge/Spotify-Desktop-1DB954?logo=spotify&logoColor=white">
-  </p>
+<img src="cleanify-icon.png" width="120" alt="Cleanify" />
+<h1>Cleanify</h1>
+<p><strong>The Spotify desktop, refined.</strong></p>
+<p>Glass, precision and calm — a modern theme for the Spotify desktop client, built on Spicetify.</p>
+<p>
+<a href="https://github.com/Takayashii/Cleanify"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Takayashii%2FCleanify-181717?logo=github&logoColor=white"></a>
+<a href="https://spicetify.app/docs/getting-started"><img alt="Spicetify" src="https://img.shields.io/badge/Spicetify-Compatible-1DB954?logo=spotify&logoColor=white"></a>
+<img alt="Spotify" src="https://img.shields.io/badge/Spotify-Desktop-1DB954?logo=spotify&logoColor=white">
+</p>
 </div>
+
+<br/>
+
+<img src="assets/dock-navbar.gif" width="100%" alt="Cleanify — floating dock navbar"/>
 
 ---
 
-## A quick look
+## Preview
 
 <table>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <img src="assets/live-updates.gif" alt="Live updates"/>
-      <br/><sub><b>Live updates</b><br/>Change a setting and watch it happen — no reloads.</sub>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <img src="assets/lyrics-integration.gif" alt="Spicy Lyrics"/>
-      <br/><sub><b>Spicy Lyrics</b><br/>Synced, animated lyrics inside Now Playing.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <img src="assets/canvas-features.gif" alt="Canvas"/>
-      <br/><sub><b>Canvas</b><br/>Artwork that spills across the whole view.</sub>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <img src="assets/cleanify-settings.gif" alt="Cleanify Settings"/>
-      <br/><sub><b>Cleanify Settings</b><br/>Every corner of the UI, tuned to taste.</sub>
-    </td>
-  </tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<img src="assets/live-updates.gif" alt="Live updates"/>
+<br/><sub><strong>LIVE UPDATES</strong> — change a setting and see it happen, no reloads.</sub>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="assets/lyrics-integration.gif" alt="Spicy Lyrics"/>
+<br/><sub><strong>SPICY LYRICS</strong> — synced, animated lyrics inside Now Playing.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<img src="assets/canvas-features.gif" alt="Canvas"/>
+<br/><sub><strong>CANVAS</strong> — artwork that spills across the whole view.</sub>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="assets/cleanify-settings.gif" alt="Cleanify Settings"/>
+<br/><sub><strong>CLEANIFY SETTINGS</strong> — every corner of the UI, tuned to taste.</sub>
+</td>
+</tr>
 </table>
 
 ---
 
-## What it is
+## Features
 
-Cleanify swaps Spotify's stock chrome for a calm, glass‑first interface — floating player, blurred surfaces, a live settings panel and lyrics baked right in — while keeping everything you already use exactly where you expect it.
-
-It's not a set‑and‑forget skin. A big, real‑time settings panel lets you reshape the player, the sidebar, backgrounds, typography and colors without touching a line of CSS.
-
----
-
-## What you get
-
-**Looks**
-- Glass surfaces with adjustable blur, brightness, saturation, contrast and opacity.
-- Dynamic, track‑following backgrounds — or your own static image and tint.
-- Full accent/background color control, borders, radii and typography.
-
-**Player & layout**
-- Three player modes — Normal, Compact, Modern — plus floating and auto‑hide.
-- Right sidebar in Default, Compact or Modern, with its own blur and cover‑art sizing.
-- Floating, movable navbar and library with fine‑grained position and hover behavior.
-- Optional custom window controls on desktop.
-
-**Lyrics**
-- Bundled Spicy Lyrics with minimal and simple modes and selectable animation styles.
-- Duet handling, line‑hover highlight, timing offset and cache tools.
-
-**Performance**
-- A Performance Mode that drops heavy blur, glow, glass and lyrics when you want frames.
-- Import/export of your whole configuration, plus per‑area resets.
+<table>
+<tr>
+<td width="50%" valign="top">
+<p><sub><strong>SURFACES</strong></sub><br/>
+Glass panels with tunable blur, brightness, saturation, contrast and opacity.</p>
+<p><sub><strong>BACKGROUNDS</strong></sub><br/>
+Artwork that follows the track — or your own static image and tint.</p>
+<p><sub><strong>TYPE & COLOR</strong></sub><br/>
+Full accent and background control, borders, radii and custom fonts.</p>
+</td>
+<td width="50%" valign="top">
+<p><sub><strong>PLAYER & LAYOUT</strong></sub><br/>
+Normal, Compact and Modern modes; floating and auto‑hide.</p>
+<p><sub><strong>SIDEBAR</strong></sub><br/>
+Default, Compact or Modern, with its own blur and cover‑art sizing.</p>
+<p><sub><strong>PERFORMANCE</strong></sub><br/>
+One switch drops blur, glow, glass and lyrics to protect your frame rate.</p>
+</td>
+</tr>
+</table>
 
 ---
 
 ## Install
 
-**Spicetify Marketplace (recommended)**
+**Spicetify Marketplace** *(recommended)*
 
 1. Install [Spicetify Marketplace](https://github.com/spicetify/marketplace) — it bundles the Spicetify CLI.
 2. In Spotify open **Marketplace → Themes**.
@@ -118,9 +109,7 @@ spicetify apply
 
 ---
 
-## Say hello
-
-Questions, ideas or screenshots of your setup? Reach out:
+## Contact
 
 - **Portfolio:** [guns.lol/Takayashii](https://guns.lol/Takayashii/)
 - **Discord:** [Takayashii](https://discord.com/users/959071719350468619)
