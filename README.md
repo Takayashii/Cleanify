@@ -12,55 +12,7 @@
 
 <p align="center"><img src="assets/features-title.svg" width="300" alt="Features" /></p>
 
-<p align="center"><em>Every capture below is the real theme in action.</em></p>
-
-<table>
-  <tr>
-    <td width="55%" align="center" valign="middle">
-      <img src="assets/live-updates.gif" alt="Live updates" width="100%" />
-    </td>
-    <td width="45%" valign="middle">
-      <h3>Live Updates</h3>
-      <p>Every setting applies the instant you change it — colors, blur, layout and lyrics, with no reload and no restart.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="45%" valign="middle">
-      <h3>Built-in Spicy Lyrics</h3>
-      <p>Seamless integration with <strong>Spicy Lyrics</strong> — synced animation, duet handling, timing offset and cache tools, matching the translucent, futuristic aesthetic of the theme.</p>
-    </td>
-    <td width="55%" align="center" valign="middle">
-      <img src="assets/lyrics-integration.gif" alt="Spicy Lyrics Integration" width="230" />
-    </td>
-  </tr>
-  <tr>
-    <td width="55%" align="center" valign="middle">
-      <img src="assets/canvas-features.gif" alt="Canvas artwork" width="100%" />
-    </td>
-    <td width="45%" valign="middle">
-      <h3>Canvas Artwork</h3>
-      <p>Full-bleed canvas artwork that blends into the layout, with dynamic backgrounds that follow the current track.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="45%" valign="middle">
-      <h3>Deep Customization</h3>
-      <p>A live settings panel for colors, backgrounds, player and sidebar modes, typography and borders — introduced in <code>v1.1.0</code>, with import/export and per-area resets.</p>
-    </td>
-    <td width="55%" align="center" valign="middle">
-      <img src="assets/cleanify-settings.gif" alt="Cleanify Settings" width="100%" />
-    </td>
-  </tr>
-  <tr>
-    <td width="55%" align="center" valign="middle">
-      <img src="assets/dock-navbar.gif" alt="Floating dock navbar" width="100%" />
-    </td>
-    <td width="45%" valign="middle">
-      <h3>Floating Dock Navbar</h3>
-      <p>A slim, auto‑hiding dock that keeps navigation out of the way and appears exactly when you need it.</p>
-    </td>
-  </tr>
-</table>
+<p align="center"><img src="assets/cleanify-showcase.gif" width="100%" alt="Cleanify showcase" /></p>
 
 ## Install
 
