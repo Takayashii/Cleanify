@@ -20,6 +20,41 @@ It ships with a large, live settings panel, so almost every part of the UI can b
 
 The goal is simple: make Spotify feel premium, calm and personal, out of the box and without a heavy setup.
 
+## Preview
+
+<div align="center">
+  <img src="assets/dock-navbar.gif" width="880" alt="Modern dock navbar" />
+  <p><strong>Modern dock navbar</strong> — a floating, auto-hiding glass dock.</p>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="assets/live-updates.gif" width="880" alt="Live updates" />
+  <p><strong>Live updates</strong> — tweak the theme and see changes instantly, no reloads.</p>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="assets/lyrics-integration.gif" width="880" alt="Spicy Lyrics integration" />
+  <p><strong>Spicy Lyrics</strong> — synced, animated lyrics built into the player.</p>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="assets/canvas-features.gif" width="880" alt="Canvas artwork" />
+  <p><strong>Canvas</strong> — full-bleed artwork blended seamlessly into the layout.</p>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="assets/cleanify-settings.gif" width="880" alt="Cleanify settings panel" />
+  <p><strong>Cleanify Settings</strong> — tune almost everything without touching a line of CSS.</p>
+</div>
+
 ## Highlights
 
 - **Glass-first design** with blurred surfaces, optional UI tinting and dynamic or static backgrounds.
