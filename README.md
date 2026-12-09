@@ -10,7 +10,7 @@
 </p>
 </div>
 
-<p align="center"><img src="assets/features-title.svg" width="300" alt="Features" /></p>
+<h3 align="center">Features</h3>
 
 <p align="center"><img src="assets/cleanify-showcase.gif" width="100%" alt="Cleanify showcase" /></p>
 
