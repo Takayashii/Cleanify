@@ -10,11 +10,7 @@
 </p>
 </div>
 
----
-
-### Features
-
-<p align="center"><em>Every capture below is the real theme in action.</em></p>
+<h2 align="center">Features<br/><sub><em>Every capture below is the real theme in action.</em></sub></h2>
 
 <table>
   <tr>
