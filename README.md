@@ -10,10 +10,6 @@
 </p>
 </div>
 
-<br/>
-
-<img src="assets/dock-navbar.gif" width="100%" alt="Cleanify — floating dock navbar"/>
-
 ---
 
 ## Gallery
@@ -50,28 +46,15 @@
 
 ---
 
-## Features
+## What's inside
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<p><sub><strong>SURFACES</strong></sub><br/>
-Glass panels with tunable blur, brightness, saturation, contrast and opacity.</p>
-<p><sub><strong>BACKGROUNDS</strong></sub><br/>
-Artwork that follows the track — or your own static image and tint.</p>
-<p><sub><strong>TYPE & COLOR</strong></sub><br/>
-Full accent and background control, borders, radii and custom fonts.</p>
-</td>
-<td width="50%" valign="top">
-<p><sub><strong>PLAYER & LAYOUT</strong></sub><br/>
-Normal, Compact and Modern modes; floating and auto‑hide.</p>
-<p><sub><strong>SIDEBAR</strong></sub><br/>
-Default, Compact or Modern, with its own blur and cover‑art sizing.</p>
-<p><sub><strong>PERFORMANCE</strong></sub><br/>
-One switch drops blur, glow, glass and lyrics to protect your frame rate.</p>
-</td>
-</tr>
-</table>
+- **Glass surfaces** — tunable blur, brightness, saturation, contrast and opacity.
+- **Dynamic backgrounds** — artwork follows the track, or your own image and tint.
+- **Three player modes** — Normal, Compact and Modern, plus floating and auto‑hide.
+- **Sidebar modes** — Default, Compact and Modern, each with its own blur and cover‑art sizing.
+- **Spicy Lyrics built in** — synced animation, duet handling, timing offset and cache tools.
+- **Performance Mode** — drops blur, glow, glass and lyrics when you need frames.
+- **Import / export** — save and restore your whole configuration.
 
 ---
 
