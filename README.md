@@ -11,58 +11,55 @@
 
 ---
 
-## Gallery
+## Features
 
 <table>
-<tr>
-<td width="34%" align="center" valign="middle">
-<img src="assets/lyrics-integration.gif" width="200" alt="Spicy Lyrics"/>
-</td>
-<td width="66%" valign="middle">
-<h3>Spicy Lyrics</h3>
-<p>Synced, animated lyrics that live right inside Now Playing. Minimal and simple modes, selectable animation styles, duet handling, a playback timing offset and cache tools — all built in.</p>
-<p><sub>Also available in Fullscreen, Cinema View and Popup Lyrics.</sub></p>
-</td>
-</tr>
+  <tr>
+    <td width="55%">
+      <img src="assets/live-updates.gif" alt="Live updates" width="100%" />
+    </td>
+    <td width="45%">
+      <h3>Live Updates</h3>
+      <p>Every setting applies the instant you change it — colors, blur, layout and lyrics, with no reload and no restart.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="45%">
+      <h3>Built-in Spicy Lyrics</h3>
+      <p>Seamless integration with <strong>Spicy Lyrics</strong> — synced animation, duet handling, timing offset and cache tools, matching the translucent, futuristic aesthetic of the theme.</p>
+    </td>
+    <td width="55%">
+      <img src="assets/lyrics-integration.gif" alt="Spicy Lyrics Integration" width="230" />
+    </td>
+  </tr>
+  <tr>
+    <td width="55%">
+      <img src="assets/canvas-features.gif" alt="Canvas artwork" width="100%" />
+    </td>
+    <td width="45%">
+      <h3>Canvas Artwork</h3>
+      <p>Full-bleed canvas artwork that blends into the layout, with dynamic backgrounds that follow the current track.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="45%">
+      <h3>Deep Customization</h3>
+      <p>A live settings panel for colors, backgrounds, player and sidebar modes, typography and borders — introduced in <code>v1.1.0</code>, with import/export and per-area resets.</p>
+    </td>
+    <td width="55%">
+      <img src="assets/cleanify-settings.gif" alt="Cleanify Settings" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td width="55%">
+      <img src="assets/dock-navbar.gif" alt="Floating dock navbar" width="100%" />
+    </td>
+    <td width="45%">
+      <h3>Floating Dock Navbar</h3>
+      <p>A slim, auto‑hiding dock that keeps navigation out of the way and appears exactly when you need it.</p>
+    </td>
+  </tr>
 </table>
-
-<table>
-<tr>
-<td width="33%" align="center" valign="top">
-<img src="assets/live-updates.gif" width="100%" alt="Live updates"/>
-<br/><sub><strong>LIVE UPDATES</strong><br/>See every change the moment you make it.</sub>
-</td>
-<td width="33%" align="center" valign="top">
-<img src="assets/canvas-features.gif" width="100%" alt="Canvas"/>
-<br/><sub><strong>CANVAS</strong><br/>Artwork that spills across the whole view.</sub>
-</td>
-<td width="33%" align="center" valign="top">
-<img src="assets/cleanify-settings.gif" width="100%" alt="Cleanify Settings"/>
-<br/><sub><strong>SETTINGS</strong><br/>Tune the entire UI, no CSS required.</sub>
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td align="center">
-<img src="assets/dock-navbar.gif" width="700" alt="Floating dock navbar"/>
-<br/><sub><strong>FLOATING DOCK NAVBAR</strong><br/>A slim, auto‑hiding dock that keeps navigation out of the way.</sub>
-</td>
-</tr>
-</table>
-
----
-
-## What's inside
-
-- **Glass surfaces** — tunable blur, brightness, saturation, contrast and opacity.
-- **Dynamic backgrounds** — artwork follows the track, or your own image and tint.
-- **Three player modes** — Normal, Compact and Modern, plus floating and auto‑hide.
-- **Sidebar modes** — Default, Compact and Modern, each with its own blur and cover‑art sizing.
-- **Spicy Lyrics built in** — synced animation, duet handling, timing offset and cache tools.
-- **Performance Mode** — drops blur, glow, glass and lyrics when you need frames.
-- **Import / export** — save and restore your whole configuration.
 
 ---
 
