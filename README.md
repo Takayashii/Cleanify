@@ -12,7 +12,7 @@
 
 ---
 
-## Features
+### Features
 
 <p align="center"><em>Every capture below is the real theme in action.</em></p>
 
