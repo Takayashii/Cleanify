@@ -1,6 +1,5 @@
 <div align="center">
-<img src="cleanify-icon.png" width="120" alt="Cleanify" />
-<h1>Cleanify</h1>
+<img src="Cleanify-text.png" width="760" alt="Cleanify" />
 <p><strong>The Spotify desktop, refined.</strong></p>
 <p>Glass, precision and calm — a modern theme for the Spotify desktop client, built on Spicetify.</p>
 <p>
@@ -40,6 +39,15 @@
 <td width="33%" align="center" valign="top">
 <img src="assets/cleanify-settings.gif" width="100%" alt="Cleanify Settings"/>
 <br/><sub><strong>SETTINGS</strong><br/>Tune the entire UI, no CSS required.</sub>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center">
+<img src="assets/dock-navbar.gif" width="700" alt="Floating dock navbar"/>
+<br/><sub><strong>FLOATING DOCK NAVBAR</strong><br/>A slim, auto‑hiding dock that keeps navigation out of the way.</sub>
 </td>
 </tr>
 </table>
