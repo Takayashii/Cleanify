@@ -8741,6 +8741,7 @@ PLAYBACK BAR
 (function CleanifyUpdatePanel(){
   var REPO = 'Takayashii/Cleanify';
   var LS_DISMISS = 'cleanify.update.dismissedTag';
+  var LS_SEEN = 'cleanify.update.seenVersion';
   var SS_CHECK = 'cleanify.update.checked';
 
   function norm(s){ return String(s || '').replace(/^\s*[vV]/, '').trim(); }
@@ -8766,6 +8767,36 @@ PLAYBACK BAR
       if(C && C.get) return await C.get('https://api.github.com/repos/' + REPO + '/releases/latest');
     }catch(e){}
     return null;
+  }
+
+  async function fetchReleaseByTag(tag){
+    var raw = String(tag || '').trim();
+    var candidates = [];
+    if(raw){
+      if(/^v/i.test(raw)) candidates.push(raw);
+      else { candidates.push('v' + raw); candidates.push(raw); }
+    }
+    for(var i = 0; i < candidates.length; i++){
+      try{
+        var r = await fetch('https://api.github.com/repos/' + REPO + '/releases/tags/' + encodeURIComponent(candidates[i]), { headers: { Accept: 'application/vnd.github+json' } });
+        if(r && r.ok) return await r.json();
+      }catch(e){}
+      try{
+        var C = window.Spicetify && window.Spicetify.CosmosAsync;
+        if(C && C.get) return await C.get('https://api.github.com/repos/' + REPO + '/releases/tags/' + encodeURIComponent(candidates[i]));
+      }catch(e){}
+    }
+    return null;
+  }
+
+  function hasPriorInstall(){
+    try{
+      for(var i = 0; i < localStorage.length; i++){
+        var k = localStorage.key(i);
+        if(k && k.indexOf('cleanify') === 0) return true;
+      }
+    }catch(e){}
+    return false;
   }
 
   function esc(s){
@@ -8831,7 +8862,8 @@ PLAYBACK BAR
     (document.head || document.documentElement).appendChild(s);
   }
 
-  function show(rel, tag){
+  function show(rel, tag, mode){
+    var isUpdate = mode !== 'whatsnew';
     injectCss();
     var overlay = document.createElement('div');
     overlay.className = 'ch-upd-overlay';
@@ -8853,10 +8885,12 @@ PLAYBACK BAR
     titles.className = 'ch-upd-titles';
     var title = document.createElement('div');
     title.className = 'ch-upd-title';
-    title.textContent = 'Cleanify update available';
+    title.textContent = isUpdate ? 'Cleanify update available' : 'What\u2019s new in Cleanify';
     var sub = document.createElement('div');
     sub.className = 'ch-upd-sub';
-    sub.textContent = 'You are on v' + norm(CH_VERSION) + ' \u2014 latest is ' + norm(tag);
+    sub.textContent = isUpdate
+      ? 'You are on v' + norm(CH_VERSION) + ' \u2014 latest is ' + norm(tag)
+      : 'You are on v' + norm(CH_VERSION);
     titles.appendChild(title);
     titles.appendChild(sub);
 
@@ -8895,7 +8929,9 @@ PLAYBACK BAR
     var close = document.createElement('button');
     close.type = 'button';
     close.className = 'ch-upd-btn primary';
-    close.textContent = 'Close';
+    close.textContent = isUpdate ? 'Close' : 'Got it';
+
+    if(!isUpdate){ check.style.display = 'none'; label.style.display = 'none'; }
 
     foot.appendChild(check);
     foot.appendChild(label);
@@ -8910,8 +8946,10 @@ PLAYBACK BAR
     document.body.appendChild(overlay);
 
     function dismiss(){
-      if(check.checked) storageSet(localStorage, LS_DISMISS, tag);
-      else storageSet(localStorage, LS_DISMISS, null);
+      if(isUpdate){
+        if(check.checked) storageSet(localStorage, LS_DISMISS, tag);
+        else storageSet(localStorage, LS_DISMISS, null);
+      }
       document.removeEventListener('keydown', onKey);
       try{ overlay.remove(); }catch(e){}
     }
@@ -8933,11 +8971,27 @@ PLAYBACK BAR
     }
     var rel = await fetchLatest();
     storageSet(sessionStorage, SS_CHECK, '1');
-    if(!rel || !rel.tag_name || rel.draft || rel.prerelease) return;
-    var tag = rel.tag_name;
-    if(storageGet(localStorage, LS_DISMISS) === tag) return;
-    if(!isOlder(CH_VERSION, tag)) return;
-    show(rel, tag);
+    var installed = norm(CH_VERSION);
+    var seen = norm(storageGet(localStorage, LS_SEEN));
+    var latestOk = !!(rel && rel.tag_name && !rel.draft && !rel.prerelease);
+    var latestTag = latestOk ? rel.tag_name : '';
+
+    if(latestOk && isOlder(CH_VERSION, latestTag)){
+      if(storageGet(localStorage, LS_DISMISS) !== latestTag) show(rel, latestTag, 'update');
+      return;
+    }
+
+    if(!seen && !hasPriorInstall()){
+      storageSet(localStorage, LS_SEEN, installed);
+      return;
+    }
+    if(seen && seen === installed) return;
+
+    var notesRel = null;
+    if(latestOk && norm(latestTag) === installed) notesRel = rel;
+    else notesRel = await fetchReleaseByTag(installed);
+    storageSet(localStorage, LS_SEEN, installed);
+    if(notesRel) show(notesRel, installed, 'whatsnew');
   }
 
   setTimeout(run, 1200);
