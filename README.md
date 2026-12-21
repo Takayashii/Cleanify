@@ -57,6 +57,7 @@ A full desktop redesign — not a skin. Cleanify rebuilds Spotify around glass, 
 - Performance issues have been resolved
 - Default window buttons in Modern navbar mode were still usable while invisible
 - Fixed "Add to playlist" button shifting on the player
+- Cleanify settings could not be opened in Modern Navbar when the account had no profile picture
 
 ## Install
 
