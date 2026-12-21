@@ -4,7 +4,7 @@
 <p>Glass, precision and calm — a modern theme for the Spotify desktop client, built on Spicetify.</p>
 <p>
 <a href="https://github.com/Takayashii/Cleanify"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Takayashii%2FCleanify-181717?logo=github&logoColor=white"></a>
-<a href="https://github.com/Takayashii/Cleanify/releases"><img alt="Version" src="https://img.shields.io/badge/Version-1.2.1-4FD8EB?logo=github&logoColor=white"></a>
+<a href="https://github.com/Takayashii/Cleanify/releases"><img alt="Version" src="https://img.shields.io/badge/Version-1.2.2-4FD8EB?logo=github&logoColor=white"></a>
 <a href="https://spicetify.app/docs/getting-started"><img alt="Spicetify" src="https://img.shields.io/badge/Spicetify-Compatible-1DB954?logo=spotify&logoColor=white"></a>
 <img alt="Spotify" src="https://img.shields.io/badge/Spotify-Desktop-1DB954?logo=spotify&logoColor=white">
 </p>
@@ -43,6 +43,20 @@ A full desktop redesign — not a skin. Cleanify rebuilds Spotify around glass, 
 - Import and export your configuration, and reset color, theme or layout individually.
 - A Performance Mode that drops heavy blur, glow, glass and lyrics when you need frames.
 - Developer Mode with extra logging and debug utilities for power users.
+
+
+## What's new (v1.2.2)
+
+**What's new**
+- Zaktualizowana wersja Spicy Lyrics - więcej integracji z napisami
+- Więcej opcji dla napisów, np. własna czcionka
+- Ulepszenia UI
+- Przesuwanie nazwy utworu oraz wykonawcy na playerze
+
+**Fixed**
+- Błędy z wydajnością zostały rozwiązane
+- Domyślne przyciski okna w trybie navbaru modern dalej były używalne, ale niewidoczne
+- Przesuwanie przycisku "Add to playlist" na playerze zostało poprawione
 
 ## Install
 
