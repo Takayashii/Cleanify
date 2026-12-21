@@ -1,4 +1,4 @@
-﻿var CH_VERSION = '1.2.1';
+﻿var CH_VERSION = '1.2.2';
 // Cleanify Modern Splash Screen
 (function CleanifySplash() {
     const styles = `

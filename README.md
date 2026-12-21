@@ -48,15 +48,15 @@ A full desktop redesign — not a skin. Cleanify rebuilds Spotify around glass, 
 ## What's new (v1.2.2)
 
 **What's new**
-- Zaktualizowana wersja Spicy Lyrics - więcej integracji z napisami
-- Więcej opcji dla napisów, np. własna czcionka
-- Ulepszenia UI
-- Przesuwanie nazwy utworu oraz wykonawcy na playerze
+- Updated Spicy Lyrics integration with more lyrics options
+- More lyrics options, including a custom font
+- UI improvements
+- Scrolling track title and artist name on the player
 
 **Fixed**
-- Błędy z wydajnością zostały rozwiązane
-- Domyślne przyciski okna w trybie navbaru modern dalej były używalne, ale niewidoczne
-- Przesuwanie przycisku "Add to playlist" na playerze zostało poprawione
+- Performance issues have been resolved
+- Default window buttons in Modern navbar mode were still usable while invisible
+- Fixed "Add to playlist" button shifting on the player
 
 ## Install
 
